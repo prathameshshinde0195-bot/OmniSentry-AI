@@ -1,0 +1,1 @@
+"""OmniSentry application package."""
