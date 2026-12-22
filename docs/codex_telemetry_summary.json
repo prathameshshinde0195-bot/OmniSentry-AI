@@ -1,0 +1,150 @@
+{
+  "project": "OmniSentry AI",
+  "evidence_generated_at_ist": "2026-12-23 00:09:15 IST",
+  "codex_session": {
+    "session_id": "01a23d75-c22b-70a0-988f-523ca2ea9f7f",
+    "originator": "Codex Desktop",
+    "cli_version": "0.173.0-alpha.4.1",
+    "source": "vscode",
+    "model_provider": "openai",
+    "started_at_ist": "2026-12-04 01:23:37 IST",
+    "models_seen": [
+      "gpt-6-luna"
+    ],
+    "reasoning_efforts_seen": [
+      "medium"
+    ]
+  },
+  "totals": {
+    "completed_turns_in_main_rollout": 3,
+    "interrupted_initial_turn_note": "1 earlier 2.4-second interrupted turn exists in compressed .jsonl.zst rollout (2026-12-04 01:20:57 IST); omitted from token sum because zstandard is not installed.",
+    "api_calls": 73,
+    "tool_calls": 69,
+    "visible_messages": 25,
+    "active_duration_ms": 3624628,
+    "token_usage": {
+      "input_tokens": 10411993,
+      "cached_input_tokens": 10097167,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 50630,
+      "reasoning_output_tokens": 23693,
+      "total_tokens": 10462623
+    }
+  },
+  "capabilities_seen": {
+    "codex_exec_js": 14,
+    "web_research (web__run)": 9,
+    "McpToolCall": 8,
+    "CommandExecution": 32,
+    "web.search": 8,
+    "file_editing (apply_patch)": 11,
+    "FileChange": 8,
+    "shell_execution (exec_command)": 28,
+    "vision (view_image)": 3,
+    "wait": 4
+  },
+  "turns": [
+    {
+      "turn_number": 1,
+      "turn_id": "01a23d78-3525-77a1-99d4-e9f42946f939",
+      "started_at_ist": "2026-12-04 01:23:37 IST",
+      "completed_at_ist": "2026-12-04 01:28:33 IST",
+      "duration_ms": 295525,
+      "time_to_first_token_ms": 2358,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "status": "completed",
+      "api_calls": 14,
+      "tool_calls": 13,
+      "tools_used": [
+        "codex_exec_js",
+        "web_research (web__run)",
+        "McpToolCall",
+        "CommandExecution",
+        "web.search",
+        "file_editing (apply_patch)",
+        "FileChange",
+        "shell_execution (exec_command)"
+      ],
+      "token_usage": {
+        "input_tokens": 748632,
+        "cached_input_tokens": 699264,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13118,
+        "reasoning_output_tokens": 2861,
+        "total_tokens": 761750
+      }
+    },
+    {
+      "turn_number": 2,
+      "turn_id": "01a2665c-9924-7003-bb49-c27886e9831f",
+      "started_at_ist": "2026-12-11 23:57:54 IST",
+      "completed_at_ist": "2026-12-11 23:58:20 IST",
+      "duration_ms": 25706,
+      "time_to_first_token_ms": 2290,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "status": "completed",
+      "api_calls": 2,
+      "tool_calls": 1,
+      "tools_used": [
+        "web_research (web__run)",
+        "web.search"
+      ],
+      "token_usage": {
+        "input_tokens": 164947,
+        "cached_input_tokens": 93824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 986,
+        "reasoning_output_tokens": 464,
+        "total_tokens": 165933
+      }
+    },
+    {
+      "turn_number": 3,
+      "turn_id": "01a28ed2-d697-7b53-9a84-1a097d5d5850",
+      "started_at_ist": "2026-12-19 20:31:51 IST",
+      "completed_at_ist": "2026-12-19 21:26:55 IST",
+      "duration_ms": 3303397,
+      "time_to_first_token_ms": 8671,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "status": "completed",
+      "api_calls": 57,
+      "tool_calls": 55,
+      "tools_used": [
+        "web_research (web__run)",
+        "codex_exec_js",
+        "shell_execution (exec_command)",
+        "McpToolCall",
+        "CommandExecution",
+        "file_editing (apply_patch)",
+        "FileChange",
+        "vision (view_image)",
+        "wait",
+        "web.search"
+      ],
+      "token_usage": {
+        "input_tokens": 9498414,
+        "cached_input_tokens": 9304079,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 36526,
+        "reasoning_output_tokens": 20368,
+        "total_tokens": 9534940
+      }
+    }
+  ],
+  "followup_verification_pass": {
+    "tool": "Antigravity (Gemini Helium High)",
+    "scope": [
+      "Extracted exact token/message/tool telemetry from raw Codex rollout JSONL",
+      "Added AGENTS.md, LICENSE, pyproject.toml, .streamlit/config.toml, render.yaml",
+      "Added scripts/send_sample_events.py and sidebar Quick Demo button in dashboard.py",
+      "Added pytest suite (tests/test_api.py, test_store.py, test_analyzer.py, test_sandbox.py)",
+      "Upgraded GitHub Actions CI matrix and added weekly scheduled audit workflow",
+      "Installed virtualenv dependencies, ran compileall and pytest",
+      "Initialized Git repository with staged lifecycle commit history",
+      "Built updated Evidence Pack PDF and clean runnable release ZIP"
+    ]
+  }
+}
