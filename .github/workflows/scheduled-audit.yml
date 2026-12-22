@@ -1,0 +1,32 @@
+name: Scheduled Health & Compile Audit
+
+on:
+  schedule:
+    - cron: "0 4 * * 1" # Every Monday at 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt httpx
+      - name: Check source compilation
+        run: python -m compileall -q app dashboard.py scripts tests
+      - name: Run regression tests
+        run: pytest -q
+      - name: Verify no .env or secret files tracked
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$|secrets\.toml$'; then
+            echo "Secret file tracked in git!"
+            exit 1
+          fi
