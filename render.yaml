@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: omnisentry-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: OMNISENTRY_DB
+        value: /tmp/omnisentry-incidents.db
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: INGESTION_RATE_PER_MINUTE
+        value: "120"
+  - type: web
+    name: omnisentry-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run dashboard.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true
+    envVars:
+      - key: OMNISENTRY_API_URL
+        sync: false
